@@ -1,0 +1,30 @@
+{
+  "site": "houseofpianomusicacademy",
+  "originalUrl": "https://houseofpianomusicacademy.com",
+  "originalDomain": "houseofpianomusicacademy.com",
+  "siteType": "single-page",
+  "industry": "music-academy",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Oswald", "allowed": ["Oswald"], "maxFamilies": 1 },
+  "colours": { "brand": ["#ed6a50", "#171717"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.3,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#28 Bento Editorial"],
+    "layout": ["#63 Split-Screen", "#65 Immersive Full-Screen"],
+    "interaction": ["#16 3D / Spatial UI", "#72 Scroll-Triggered Animation"]
+  },
+  "notes": ["Original coral, black, white, music-staff artwork, photography and YouTube performances retained.", "Demo form submits through the academy's real WhatsApp number."]
+}

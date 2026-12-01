@@ -1,0 +1,18 @@
+{
+  "site": "houseofpianomusicacademy",
+  "industry": "music-academy",
+  "style": {
+    "primary": "#11 Dark Luxury",
+    "supporting": ["#28 Bento Editorial"],
+    "layout": ["#63 Split-Screen", "#65 Immersive Full-Screen"],
+    "interaction": ["#16 3D / Spatial UI", "#72 Scroll-Triggered Animation"]
+  },
+  "fonts": ["Oswald"],
+  "palette": ["#ed6a50", "#171717", "#f4efe8"],
+  "hero": "coral split screen with oversized condensed type and an arched 3D stage photograph, crossed by the original music-staff artwork",
+  "sections": ["split hero", "dark about with feature grid", "interactive instrument stage", "split-screen concert editorial", "testimonial and video switcher", "six-image magazine gallery", "compact demo form and footer"],
+  "motifs": ["original sweeping music staff", "piano-key rhythm", "guitar-headstock arch from the logo"],
+  "components": ["InstrumentStage", "TiltCard", "TestimonialSwitcher", "GalleryLightbox", "DemoForm"],
+  "header": "sticky black, original white logo left, centred navigation and coral phone action",
+  "footer": "compact black single-row composition"
+}
